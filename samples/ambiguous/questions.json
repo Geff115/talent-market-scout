@@ -1,0 +1,10 @@
+[
+  {
+    "type": "clarify",
+    "questions": [
+      "Which city or metropolitan area in Texas are you targeting?",
+      "What engineering discipline (e.g., software, civil, mechanical, electrical) should the search focus on?"
+    ],
+    "answer": "1. Dallas. 2. software engineering"
+  }
+]

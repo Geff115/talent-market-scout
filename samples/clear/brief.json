@@ -1,0 +1,70 @@
+{
+  "summary": "The market outlook for Data Analyst roles in Bangalore is favourable, based on 35 relevant postings, with 26 posted in the last 14 days. Top employers include Eurofins GSC IT DC, Smiths Detection, and Target, and the most-named skills are SQL, Power BI, data modelling, intelligent automation, and data analytics. Only four postings state pay, which is too few to report a median range.",
+  "insights": [
+    {
+      "finding": "35 relevant postings analysed; 26 posted in the last 14 days.",
+      "confidence": "Medium",
+      "postings": 35
+    },
+    {
+      "finding": "Top employers: Eurofins GSC IT DC (3), Smiths Detection (2), Target (2).",
+      "confidence": "Medium",
+      "postings": 35
+    },
+    {
+      "finding": "Only 4 postings state pay; too few to report a range.",
+      "confidence": "Low",
+      "postings": 4
+    },
+    {
+      "finding": "Most-named skills: sql (4), power bi (2), data modelling (2), intelligent automation (2), data analytics (2).",
+      "confidence": "Low",
+      "postings": 35
+    }
+  ],
+  "recommendations": {
+    "job_title": "Data Analyst",
+    "salary_band": "Not enough disclosed salaries to recommend a band",
+    "top_skills": [
+      "sql",
+      "power bi",
+      "data modelling",
+      "intelligent automation",
+      "data analytics"
+    ]
+  },
+  "hiring_outlook": "Favourable",
+  "outlook_reason": "61 matching postings are live, a modest level of competing demand.",
+  "run_notes": {
+    "questions_and_answers": [],
+    "search_plan": {
+      "titles": [
+        "Data Analyst",
+        "Business Data Analyst",
+        "Data Insights Analyst"
+      ],
+      "where": "Bangalore",
+      "country": "in",
+      "max_days_old": 30
+    },
+    "postings_fetched": 36,
+    "postings_relevant": 35,
+    "postings_skill_analysed": 35,
+    "market_total_reported_by_adzuna": 61,
+    "broaden_retries": 0,
+    "assumptions": [],
+    "errors": [],
+    "evidence_urls": [
+      "https://www.adzuna.in/details/5983734064?utm_medium=api",
+      "https://www.adzuna.in/details/5969568911?utm_medium=api",
+      "https://www.adzuna.in/details/5987233012?utm_medium=api",
+      "https://www.adzuna.in/details/5996767200?utm_medium=api",
+      "https://www.adzuna.in/details/5988869393?utm_medium=api",
+      "https://www.adzuna.in/details/5972408749?utm_medium=api",
+      "https://www.adzuna.in/details/5972370915?utm_medium=api",
+      "https://www.adzuna.in/details/5987239980?utm_medium=api",
+      "https://www.adzuna.in/details/5979238099?utm_medium=api",
+      "https://www.adzuna.in/details/5989783492?utm_medium=api"
+    ]
+  }
+}
